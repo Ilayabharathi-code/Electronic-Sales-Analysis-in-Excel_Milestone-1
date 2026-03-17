@@ -7,36 +7,33 @@ To analyze electronics sales data and derive actionable insights that help impro
 # Context
 The organization requires data-driven insights to understand product performance, analyze customer behavior, and improve overall sales efficiency.
 # Project Workflow
-Data Import
-Data Cleaning
-Data Transformation
-Formula-Based Analysis
-Pivot Tables and Charts
-Dashboard Creation
-What-If Analysis and Goal Seek
-Macros and Automation
-Power Pivot Data Modeling
+Data Import, Data Cleaning, 
+Data Transformation, 
+Formula-Based Analysis, 
+Pivot Tables and Charts, 
+Dashboard Creation, 
+What-If Analysis and Goal Seek, 
+Macros and Automation, 
+Power Pivot Data Modeling.
 # Data Understanding
-Raw unstructured sales records
-Multiple related tables such as Sales, Customers, and Products
+Raw unstructured sales records, Multiple related tables such as Sales, Customers and Products
 Structured transactional dataset
 # Data Cleaning
-Data imported using Power Query
-Removed duplicates
-Handled missing values
+Data imported using Power Query, 
+Removed duplicates, 
+Handled missing values, 
 Standardized formats and values
 # Derived Metrics
-Total Sales
-Performance Indicators
-Profit (20 percent)
+Total Sales, 
+Performance Indicators, 
+Profit (20 percent).
 # Filtering and Segmentation
-Product-wise analysis
-Region-wise analysis
-Customer-wise analysis
+Product-wise analysis, 
+Region-wise analysis,
+Customer-wise analysis.
 # Formula-Based Analysis
-SUM, AVERAGE, COUNTIFS
-IF, IFERROR
-VLOOKUP or XLOOKUP
+SUM, SUMIF, IF,IFS, AVERAGE, COUNT, COUNTIFS, IFERROR, MAX, MIN, NESTEDIF, CONCAT, AVERAGEIF
+VLOOKUP AND XLOOKUP
 # EDA and Visualization
 Pivot Tables for trend analysis
 Charts for comparison
